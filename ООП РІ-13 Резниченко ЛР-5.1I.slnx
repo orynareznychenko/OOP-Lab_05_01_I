@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="UnitTest1/UnitTest1.vcxproj" />
+  <Project Path="ООП РІ-13 Резниченко ЛР-5.1I/ООП РІ-13 Резниченко ЛР-5.1I.vcxproj" Id="579f5f9a-5cb2-4256-ad00-e29d45099752" />
+</Solution>
